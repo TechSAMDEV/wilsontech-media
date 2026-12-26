@@ -1,0 +1,51 @@
+# Apache / cPanel. Copy this file into the top of site/ (public_html) together with the site files.
+# Needs mod_rewrite and mod_headers, which shared hosts normally have switched on.
+
+Options -MultiViews -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+
+# Old wilsontechmedia.com addresses and retired pages, sent to their current page.
+RewriteRule ^index/?$                 /           [R=301,L]
+RewriteRule ^about/?$                 /company    [R=301,L]
+RewriteRule ^about-us/?$              /company    [R=301,L]
+RewriteRule ^our-team/?$              /company    [R=301,L]
+RewriteRule ^technology-solutions/?$  /solutions  [R=301,L]
+RewriteRule ^electronic-products/?$   /solutions  [R=301,L]
+RewriteRule ^contact-us/?$            /contact    [R=301,L]
+RewriteRule ^security/?$              /solutions  [R=301,L]
+RewriteRule ^product(/.*)?$           /solutions  [R=301,L]
+RewriteRule ^Wilson(/.*)?$            /           [R=301,L]
+
+# Clean addresses: /company.html -> /company, and /company/ -> /company
+RewriteCond %{THE_REQUEST} \s/+([^?\s]+?)\.html[\s?]
+RewriteRule ^ /%1 [R=301,L,NE]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# Serve /company from company.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+)$ $1.html [L]
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set X-Frame-Options "DENY"
+  # If you move the contact forms off Supabase project ndlrjfhhropxfpwbkfiy, put your own form address in connect-src.
+  Header always set Content-Security-Policy-Report-Only "default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self' https://ndlrjfhhropxfpwbkfiy.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'"
+  # File names under /assets and /img change whenever their content changes, so they can be cached for a year.
+  <If "%{REQUEST_URI} =~ m#^/(assets|img)/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+</IfModule>

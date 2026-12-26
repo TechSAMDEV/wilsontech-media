@@ -1,0 +1,171 @@
+URL: https://wilsongrc.com/e_productshow/?22-P4-Outdoor-Full-Color-Display-22.html
+TITLE: P4 Outdoor Full Color Display
+
+P4 Outdoor Full Color Display 
+ Online Inquiry 
+ Navigation 
+ Home 
+ About Us 
+ Products 
+ Industrial Products 
+ LED Display 
+ Multi-media 
+ Home Appliances 
+ Product test1 
+ News 
+ Service 
+ Contact Us 
+ Products >> LED Display >> 
+ P4 Outdoor Full Color Display
+ Product No.：2022719113820
+ Online Inquiry 
+ Pixel Pitch 
+ 4 
+ mm 
+ Resolution 
+ 80 
+ × 
+ 40 
+ Pixel Quanity 
+ 3200 
+ Dimension 
+ 320 
+ mm 
+ × 
+ 160 
+ mm 
+ Pixel Configuration 
+ SMD red+green+bule 
+ Power 
+ =<36W 
+ Electric Current 
+ 7.2A 
+ Lamp 
+ SMD1921 
+ Dimension 
+ 960 
+ mm （ W ） 
+ × 
+ 960 
+ mm （ H ） 
+ 100 
+ mm （ T ） 
+ Resolution 
+ 96 
+ × 
+ 96 
+ Power supply 
+ 5V60A300W 200-240V 
+ Maintenance type 
+ Simple iron cabinet rear maintenance 
+ Power Supply Quanity 
+ 3 PCS 
+ Dimension 
+ 640 
+ mm （ W ） 
+ × 
+ 640 
+ mm （ H ） 
+ 100 
+ mm （ T ） 
+ Resolution 
+ 160 
+ × 
+ 160 
+ Power supply 
+ 5V60A300W 200-240V 
+ Maintenance type 
+ Simple iron cabinet rear maintenance 
+ Power Supply Quanity 
+ 2 PCS 
+ Pixel Density 
+ 62500 
+ Input Voltage 
+ AC110~240V 
+ Ave.Power
+ Consumption 
+ 300 
+ Working
+ Temperature 
+ -10 ℃ ~50 ℃ 
+ Max.Power
+ Consumption 
+ 900 
+ Storing Temperature 
+ -20 ℃ ~60 ℃ 
+ Driving IC 
+ Constant Current Driving 
+ Working humidity 
+ 10% ～ 80%RH 
+ Refresh Rate 
+ 1920Hz 
+ Viewing Angle 
+ H: 160°/V: 140° 
+ Brightness 
+ 5500 nits 
+ Lifespan 
+ 100000hrs 
+ IP Grade 
+ IP65 
+ Control 
+ Syn/Asynchronous 
+ Repetition Frequency 
+ 50/60Hz 
+ Standard
+ Packing 
+ woode case 
+ Previous Product： P10 Outdoor Full Color Display 
+ Inquiry
+ Inquiry Product * 
+ Inquiry Quantity 
+ E-mail * 
+ Content * 
+ Code * 
+ Submit 
+ Reset 
+ Related Products
+ P10 Outdoor Full Color Display 
+ Products Category
+ Industrial Products 
+ LED Display 
+ Multi-media 
+ + 
+ Microphone 
+ Camera 
+ Laptop 
+ All-in-One PC 
+ Podium 
+ Interactive board 
+ Home Appliances 
+ + 
+ LED TV 
+ Gas Cooker 
+ Air Conditioning 
+ Product test1 
+ Contact Us
+ Call 
+ Menu 
+ Top 
+ function CheckJob1()
+ {
+ if(document.form1.email.value == ""){alert("Please enter the email number?");document.form1.email.focus();return false;}
+ return true;
+ }
+ Link 
+ Google 
+ Baidu 
+ Navigation
+ Home 
+ About Us 
+ Products 
+ News 
+ Service 
+ Contact Us 
+ Subscribe
+ If you want to get our product update information in a timely manner, please fill in your e-mail message to let us contact you, we will send product information to your e-mail. 
+ Submit 
+ Contact Us
+ QR code
+ Copyright © Wilson Multimedia Technologies All Rights Reserved SiteMap 
+ Google |
+ Baidu |

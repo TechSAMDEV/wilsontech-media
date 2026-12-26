@@ -1,0 +1,338 @@
+--- PDF page 1 ---
+Wilson....makes it better
+Wilson Multimedia Technologies Concepts Ltd
+
+--- PDF page 2 ---
+Contents 
+                     
+Part 1
+                 
+Part 2
+                 
+Part 3
+                 
+Part 5
+                 
+Part 4
+--- PDF page 3 ---
+• Established in the year 2011;
+• Staff: 200 persons;
+• R&D engineering team: 90 persons(master, PhD 
+educational background)
+    
+      
+• Production: 30,000 square meters;
+• Annual R&D investment: 15% of the revenue
+• Total revenue:60million US dollars;
+;
+• Core competency: self-developed core technology;
+• Certification: CE, FCC
+• 50 technical patents and 20 software copyrights.
+Company  Profile
+1
+
+--- PDF page 4 ---
+Distribution
+Shandong
+    
+Hangzhou
+Sales / R&D in Hangzhou
+Company  Profile
+   
+   
+Manufacturing facility in Shandong
+2
+Xi'an
+Manufacturing facility in Wux
+Manufacturing facility inXi'an
+i
+Wuxi
+--- PDF page 5 ---
+ISO Certified Workshop
+Company  Profile
+3
+
+--- PDF page 6 ---
+From concept, design to finished products
+Company  Profile
+4
+From module to electric circuit board 
+From single piece of glass for lens to housing
+We design & manufacture by ourselves
+Optimum cost control, high & consistent 
+quality ensured and fast delivery guaranteed
+
+--- PDF page 7 ---
+Complete Inspection Facilities
+Company  Profile
+5
+
+--- PDF page 8 ---
+Custom Long Range Surveillance Camera System
+Product Introduction
+6
+--- PDF page 9 ---
+Product Introduction
+Core Technology
+7
+--- PDF page 10 ---
+8
+Software Platform
+① Area Security Defense
+② Fire Detect and Alarm
+Air Defense & Control Platform
+UAV Solution Management
+③
+Elliptical Laser Spot Technology
+Product Introduction
+
+--- PDF page 11 ---
+Ø Thermal Lens：
+     20mm, 50mm, 75mm, 100mm.
+Ø Lighter: 10Kg
+Ø IP67
+Ø Forest fire prevention
+    Farm Shrimp monitoring
+Ø Ship mounted
+Ø 2-axis gyro
+Ø Vertical and horizontal≤+10°
+     Accuracy≤2mrad(RMS)
+Ø Marine law enforcement
+     River inspection
+Ø Thermal camera+Visible 
+camera+Laser camera or LRF
+Ø Gyro image stabilization
+Ø Border and coastal defense
+UAV detection, tracking
+Ø Thermal detection: 
+2.5-18km
+Ø Border defense
+Coastal defense
+DMS ZS50ZS20
+Product Introduction -- Thermal Camera
+TTVC
+ DMA Multi-Sensor
+Ø Cooled or uncooled sensor
+Ø Thermal camera+Visible 
+camera+Laser camera+LRF
+Ø 0.002° ptz accuracy
+Ø Airports safety
+Anti-drone detection, auto 
+tracking
+9
+
+--- PDF page 12 ---
+ 
+       
+  
+ 
+  
+   
+ 
+ 
+  
+      
+  
+   
+ 
+ 
+   
+   
+   
+    
+ 
+  
+ 
+Products Introduction   -- Anti Drone
+      
+ 
+10
+5km Detection 10km Detection 15km Detection UAV Positioning Countermeasures 
+Integration Equipment
+Ø 5-10km detection
+Ø 3-5km directional counter
+Ø 1.5-2km omnidirectional counter
+Ø Drone RCS=0.01m² Ø Drone RCSØ Drone RCS=0.01m² =0.01m²
+
+--- PDF page 13 ---
+ 
+  
+ 
+Ø Visible Camera
+Ø Thermal Camera
+Ø 2-axis or 3-axis
+Ø 350g ~ 850g
+   
+  
+  
+ 
+Ø Dual visible camera 
+Ø Visible + Thermal camera 
+Ø 2-axis or 3-axis
+Ø 90g ~ 1300g
+Ø AI recognition
+Ø Automatic target tracking
+ 
+ 
+  
+  
+  
+Ø Dual visible + Thermal
+Ø Visible + Thermal + LRF
+Ø Cooled or uncooled thermal 
+Ø 2-axis or 3-axis
+Ø Quick release 
+Ø 200g ~ 20kgs
+ 
+  
+  
+ 
+Ø 2-axis servo-stabilized 
+image platform
+Ø AI intelligent image 
+processing unit
+ Ø Uncooled  & cooled thermal
+ camera, continuous zoom 
+visible camera, LRF or laser 
+measuring machine all in one
+Single Sensor Three SensorsDual Sensors
+Products Introduction   -- Gimbal Camera
+Unmanned Vehicle / Ship
+11
+--- PDF page 14 ---
+ 
+  
+ 
+Ø 384x288, 35mm
+Ø 1024x768 LCD display
+Ø Video output
+Ø IP66
+   
+  
+  
+ 
+ 
+ 
+Ø 640x512, 35mm / 50mm
+Ø 1024x768 OLED display
+Ø Trajectory calculation
+Ø IP67
+Ø 1000g/0.4ms anti-shock
+Ø 640x480, 50mm
+Ø 1km LRF
+Ø 1024x768 OLED display
+Ø PAL video output
+Ø IP67
+Ø 1200g/ms anti shock
+Ø 640x480, 75mm
+Ø 1024x768 OLED display
+Ø PAL video output
+Ø IP67
+Ø 1200g/ms anti-shock
+DTS S6YTS
+    Products Introduction -- Thermal Scope
+CBTS
+12
+--- PDF page 15 ---
+Products Introduction-- CCTV
+Bullet camera
+ 
+ 
+ 
+Wedge Typ
+Ø Housing 304 or 316L stainless
+ steel
+Ø Wall mounted
+Ø IP68
+Ø
+Ø H.265 encoding, 8MP 
+Ø 3x optical AF
+Ø Corridor mode, strong 
+li ght suppression
+Ø Perimeter, trip wire, 
+Ø H.265 encoding, 8MP
+Ø DC24V
+Ø POE power supply
+Ø ONVIF, GB/T28181  
+Ø Digital wide dynamic
+Ø T
+Ø H.265, 1080P px
+Ø Three streams
+ Ø BMP/JPG image  capture
+ Ø 120dB WDR
+Ø Intelligent analysis functions
+hree streams
+and face detection
+DC12V
+Dome Camera e Explosion-proof
+13
+--- PDF page 16 ---
+A. Customization--logo(even for 1 unit), software, extra long cable, special packing,   
+     ATP(acceptance test procedure, Milestone xProtect VMS), etc;
+B. Fast response mechanism--technical assistance(24hrs), real-time video demo, etc;
+C. Min. 1 year warranty period(2 years, 3 years warranty available upon request);
+D. Factory training, online training, on-site training & maintenance;
+E. At least 5 years spare parts when warranty expires;
+F. Help customers to realize localization(localization, nationlization);
+G. Many more value added services...
+After-sales Service
+14
+--- PDF page 17 ---
+CQ promises to deliver best products, services, and solutions to customers around the world.
+Certification
+15
+
+--- PDF page 18 ---
+服务内
+容
+    
+      
+“Thank you for the timely delivery of 
+equipment in 2022
+European customer use our
+thermal camera to detect & track
+drone:
+.
+Our specialists have successfully installed 
+the equipment and tested it. We are 
+completely satisfied with the quality and 
+performance of the supplied equipment.”
+Southeast Asia customer purchased 
+thermal camera for harbour 
+surveillance & management:
+“ Everything is going very well. We are also 
+working to integrate the camera into the 
+project and have not had any problems yet.
+Once again, I would like to thank ou for 
+your help.”
+Thermal camera onto tactical 
+armour vehicle.
+European customer who installed 
+our thermcal camera onto tactical 
+armour vehicle:
+“Yes, thermal camera test was successful 
+under all weather conditions. “
+Testimony
+Customer from Middle Asia.
+“We are very pleased with the build 
+quality. 
+We see that everything is filled with 
+sealant. 
+The quality of metal and plastic pleases. 
+The engineer sas that he is satisfied 
+with the image quality.”
+16
+
+--- PDF page 19 ---
+Add: Plot Ademola Adetokumbo Cresent Wuse 2, Abuja, Nigeria
+Tel: 08024499835, 0706 951 5552
+E-mail: wilsontechmedia@gmail.com
+Wilson Multimedia Technologies Concepts Ltd
+URL: www.wilsontechmedia.com
+Hangzhou Chenquan Tech Co., Ltd
+RM. 901, BLDG 2, 1418-66 MOGANSHAN RD., HANGZHOU, CHINA 310015
+TEL: +86-571-8791 8727  FAX: +86-571-8791 8750
+Mobile/whatsapp: 0086-135 8800 7693
+E-mail: sales@hzcqtech.com   
+URL: www.hzcqtech.com
+In partnership with:

@@ -1,0 +1,13 @@
+# Netlify and Cloudflare Pages. Copy this file and _headers into the top of site/ before uploading.
+# Old wilsontechmedia.com addresses and retired pages, sent to their current page.
+/index                  /            301
+/about                  /company     301
+/about-us               /company     301
+/our-team               /company     301
+/technology-solutions   /solutions   301
+/electronic-products    /solutions   301
+/contact-us             /contact     301
+/security               /solutions   301
+/product/*              /solutions   301
+/Wilson                 /            301
+/Wilson/*               /            301

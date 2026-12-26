@@ -1,0 +1,259 @@
+===== 13 82 rows
+   Display size | 55inch | 65inch | 75inch | 85inch | 86inch | 98inch
+   Model No. | QD-T3155 | QD-T3165 | QD-T3175 | QD-T3185 | QD-T3186 | QD-T3198
+   Display | Display type | AUO/CHIMEI/TCL CSOT BOE LCD panel
+   Backlight | D-LED
+   resolution | 3840*2160
+   Overall brightness | ≥300cd/㎡ | ≥320cd/㎡ | ≥350cd/㎡ | 350cd/m² | 350cd/m² | 320cd/m²
+   Contrast ratio | 5000:1 | 4000:1 | 4000:1 | 4000:1 | 4000:1 | 1200:1
+   Response time | 6.5ms | 6ms | 6ms | 6ms | 8ms | 8ms
+   Pixel pitch (mm) | 0.105(H)x 0.315(V) | 0.124×0.372 (H×V) | 0.4298 x 0.4298 | 0.4875 x 0.4875 | 0.4935 x 0.4935 | 0.5622 x 0.5622
+   Refresh rate | 60Hz
+   Viewing angle | 178/178
+   Color saturation (x% NTSC) | 0.72
+   Display area (mm) | 1209.6 (H)x680.4 (V) | 1428.48*803.52 | 1650.24×928.26 | 1872×1053 | 1895.04×1065.96 | 2158.85（H）*1214.35(V)
+   Display color | 8 bit/1.07 Billion
+   Screen life | ≥50000h
+   Aspect ratio | 16:9 (H:V)
+   Touch screen | Touch technology | Infrared touch
+   Glass | 3mm tempered anti-glare glass | 4mm tempered anti-glare glass
+   Glass hardness | 7Mohs
+   Multi-touch point | 20 points multi-touch
+   Response time | 5ms
+   Touch accuracy | ±2mm
+   Touch diameter | ≥3mm
+   Input | Finger, pen or any opaque object
+   Interface Type | USB 2.0 full speed
+   Operating Voltage | DC+5V±6%
+   Power consumption | ≤2 W
+   OPS (Optional) | Chip | NM70/H87/H81/H110/H410/H510
+   CPU | i3/i5/i7/i9
+   Generation | 2/3/4/6/7/8/9/10/11
+   RAM | 4/ 8/16GB
+   Harddisk | 128/256/512GB/1TB
+   I/o ports | JAE connector (80pin VGA*1 HDMI*1 Rj45 Gigabit *1 USB3.0*2 USB2.0*4 Auio out*1 MIC in *1 Rs232*1 DP*1 (optional)
+   System | Windows 10
+   Optional | Bluetooth 5G (Optional)
+   Android system | System | Android
+   Android version | Android 11
+   CPU architecture | A73*4 + A53*4 (4 Core+4 Core)
+   CPU working frequency | 2.28 GHz
+   CPU cores | Eight core
+   GPU | G52*8(8 Core)
+   RAM | DDR4 4GB （optional 8GB)
+   Storage | Emmc 32GB (optional 32/128)
+   Language | Simplified Chinese，traditional Chinese，English，Russian，French，Spanish，Korean，Vietnamese，Japanese，German，Portuguese，Italian(Cusomize language)
+   Power | Voltage | 100 V ~ 240 V/AC, 50/60 Hz
+   Maximum power (without OPS) | ≤120W | ≤160W | ≤280W | ≤380W | ≤380W | ≤400W
+   Standby power consumption | ≦0.5W
+   OPS power supply | 19V(DC)/5A
+   Speaker | 8Ω/10W*2 | 8Ω/10W*2 | 8Ω/10W*2 | 8Ω/10W*2 | 8Ω/10W*2 | 8Ω/10W*2
+   Power button | *1
+   Ports (on the machine, excluded OPS ports) | USB Type-c | *1
+   RS-232 IN | *1
+   RJ45 | *2
+   DP IN | *1
+   HDMI IN | *3 ( front*1）
+   MIC IN | *1
+   USB 2.0 | *2
+   USB 3.0 | *5 (front*3）
+   Earphone | *1
+   SPDIF OUT | *1
+   USB TOUCH | *2 ( front*1）
+   HDMI OUT | *1
+   Type-c | *1 ( front*1）
+   Environment | Operating temperature | 0℃ ~ 40℃
+   stored temperature | -10℃ ~ 60℃
+   Working humidity | 20% ~ 80%
+   Storage humidity | 10% ~ 60%
+   Maximum use time (hours*days) | 18Hours*7days
+   Construction | net weight | 28kg | 38Kg | 57kg | 74kg | 74kg | 87.1KG
+   Gross weight | 32.4kg | 46kg | 70kg | 91kg | 91kg | 111KG
+   interactive board size (L * W * H) | 1267.8*93.4*813.2 | 1486*93.64*913.22 | 1717.4*100.3*1056.3 | 1962.2*100.3*1194.1 | 1962.2*100.3*1194.1 | 2220*105.7*1324
+   Packing size (L * W * H) carton | 1350*190*890 | 1600*200*1030 | 1855*200*1170 | 2095*230*1320 | 2095*230*1320 | 2358*280*1485
+   VESA | 400*400 (4-M8 screw hole) | 400*200 (4-M8 screw hole) | 600*400 (4-M8 screw hole) | 600*400 (4-M8 screw hole) | 600*400 (4-M8 screw hole) | 900*600 (4-M8 screw hole)
+   Cabinet material | Aluminum frame, metal back
+   Cabinet color | Dark iron gray/black
+   Accessories | Wifi antenna | *3
+   Adsorption pen | *1
+   remote control | *1
+   Instructions | *1
+   Certificate of conformity/warranty card | *1
+   1.5m power cord | *1
+   Wall mount (screw included) | *1（set）
+===== 14 53 rows
+   Large Size Interactive LED Display
+   model number
+   screen size | 108" ( 110") | 108" ( 110") | 130" | 130" | 136" | 136" | 163" | 163" | 136" | 136"
+   panel type | led | led | led | led | led | led | led | led | led | led
+   Aspect ratio | 16:9 | 16:9 | 16:9 | 16:9 | 16:9 | 16:9 | 16:9 | 16:9 | 16:9 | 16:9
+   resolution | 2K 1920(RGB)×1080, FHD | 2K 1920(RGB)×1080, FHD | 2K 1920(RGB)×1080, FHD | 2K 1920(RGB)×1080, FHD | 2K 1920(RGB)×1080, FHD | 2K 1920(RGB)×1080, FHD | 2K 1920(RGB)×1080, FHD | 2K 1920(RGB)
+   frame rate | 30-120Hz | 30-120Hz | 30-120Hz | 30-120Hz | 30-120Hz | 30-120Hz | 30-120Hz | 30-120Hz | 30-120Hz | 30-120Hz
+   Brightnesscd/m² (Typ.) | 0-1000 adjustable, factory standard 500 | 0-1000 adjustable, factory standard 500 | 0-1000 adjustable, factory standard 500 | 0-1000 adjustable, factory standard 500 | 0-1000 
+   Contrast (Typ.) | 7000:1 | 7000:1 | 7000:1 | 7000:1 | 7000:1 | 7000:1 | 7000:1 | 7000:1 | 7000:1 | 7000:1
+   Color temperature (K) | 500—10000 adjustable | 500—10000 adjustable | 500—10000 adjustable | 500—10000 adjustable | 500—10000 adjustable | 500—10000 adjustable | 500—10000 adjustable | 500—10000 adjus
+   Brightness uniformity | ≥97% | ≥97% | ≥97% | ≥97% | ≥97% | ≥97% | ≥97% | ≥97% | ≥97% | ≥97%
+   Chromatic uniformity | Within ±0.003Cx,Cy | Within ±0.003Cx,Cy | Within ±0.003Cx,Cy | Within ±0.003Cx,Cy | Within ±0.003Cx,Cy | Within ±0.003Cx,Cy | Within ±0.003Cx,Cy | Within ±0.003Cx,Cy | Within ±0
+   drive mode | Constant current drive | Constant current drive | Constant current drive | Constant current drive | Constant current drive | Constant current drive | Constant current drive | Constant cur
+   Refresh rate (Hz) | ≥3840 | ≥3840 | ≥3840 | ≥3840 | ≥3840 | ≥3840 | ≥3840 | ≥3840 | ≥3840 | ≥3840
+   Processing depth (bits) | 14-18 | 14-18 | 14-18 | 14-18 | 14-18 | 14-18 | 14-18 | 14-18 | 14-18 | 14-18
+   Viewing angle | 160° | 160° | 160° | 160° | 160° | 160° | 160° | 160° | 160° | 160°
+   Response time | nano second | nano second | nano second | nano second | nano second | nano second | nano second | nano second | nano second | nano second
+   Display area(H×V)(mm) | 2400×1350 | 2400×1350 | 2880×1620 | 2880×1620 | 3000×1687.5 | 3000×1687.5 | 3600×2025 | 3600×2025 | 3000×1687.5 | 3000×1687.5
+   life | ≥100000 hours | ≥100000 hours | ≥100000 hours | ≥100000 hours | ≥100000 hours | ≥100000 hours | ≥100000 hours | ≥100000 hours | ≥100000 hours | ≥100000 hours
+   chip | MSD8386 | MSD8386 | MSD8386 | MSD8386 | MSD8386 | MSD8386 | MSD8386 | MSD8386 | MSD8386 | MSD8386
+   system version | Android 8.0 | Android 8.0 | Android 8.0 | Android 8.0 | Android 8.0 | Android 8.0 | Android 8.0 | Android 8.0 | Android 8.0 | Android 8.0
+   CPU | Quad-core ARM Cortex-A73×2+ Quad-core ARM Cortex-A53×2 | Quad-core ARM Cortex-A73×2+ Quad-core ARM Cortex-A53×2 | Quad-core ARM Cortex-A73×2+ Quad-core ARM Cortex-A53×2 | Quad-core ARM Cortex-A7
+   CPU working frequency | 1.7GHz | 1.7GHz | 1.7GHz | 1.7GHz | 1.7GHz | 1.7GHz | 1.7GHz | 1.7GHz | 1.7GHz | 1.7GHz
+   Number of CPU cores | quad core | quad core | quad core | quad core | quad core | quad core | quad core | quad core | quad core | quad core
+   GPU | Mail T820 | Mail T820 | Mail T820 | Mail T820 | Mail T820 | Mail T820 | Mail T820 | Mail T820 | Mail T820 | Mail T820
+   Internal cache capacity (RAM) | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3 | 2 GB DDR3
+   Internal storage capacity (ROM) | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4 | 16 GB DDR4
+   WIFI wireless network technology / frequency band | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4GHz | Wi-Fi 3 2.4G
+   Hotspot Wi-Fi Technology/Frequency | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4/5GHz | Wi-Fi 4 2.4
+   Bluetooth | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4 | 4
+   Input interface HDMI 2.0 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3 | 3
+   USB 3.0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+   USB 2.0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+   Output interface Earphone | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+   SPDIF | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+   HDMI 2.0 | - | - | - | - | - | - | - | - | 1 | 1
+   Network 10/100Mbps | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+   Front USB 2.0 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2
+   3 in 1 switch | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1
+   touch specification | Infrared touch box | - | Infrared touch box | - | Infrared touch box | - | Infrared touch box | - | Infrared touch box | -
+   touch points | 10 O'Clock | - | 10 O'Clock | - | 10 O'Clock | - | 10 O'Clock | - | 10 O'Clock | -
+   responding speed | ≤6ms | - | ≤6ms | - | ≤6ms | - | ≤6ms | - | ≤6ms | -
+   touch accuracy | 90% center area accuracy ±2mm, 10% edge area accuracy ±3mm | - | 90% center area accuracy ±2mm, 10% edge area accuracy ±3mm | - | 90% center area accuracy ±2mm, 10% edge area accuracy
+   touch diameter | ≥5mm | - | ≥5mm | - | ≥5mm | - | ≥5mm | - | ≥5mm | -
+   Input | Finger or special pen | - | Finger or special pen | - | Finger or special pen | - | Finger or special pen | - | Finger or special pen | -
+   Theoretical Clicks | unlimited | - | unlimited | - | unlimited | - | unlimited | - | unlimited | -
+   Interface Type | USB 2.0 full speed | - | USB 2.0 full speed | - | USB 2.0 full speed | - | USB 2.0 full speed | - | USB 2.0 full speed | -
+   Operating Voltage | 4.75～5.25V | - | 4.75～5.25V | - | 4.75～5.25V | - | 4.75～5.25V | - | 4.75～5.25V | -
+   Power consumption | ≤2W | - | ≤2W | - | ≤2W | - | ≤2W | - | ≤2W | -
+   trumpet | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W | 2×8Ώ20W
+   Power consumption of the whole machine (W) | <2268 | <3265 | <3543 | <3543 | <5103 | <5103 | <3543 | <3543
+   Overall size (W×H×D) (mm) | 2446.18×1483.09×79.25/50.5/80.5 | 2446.18×1483.09×60.7/90.7 | 2926.17×1753.09×45/75 | 2926.17×1753.09×50.5/80.5 | 3046.18×1820.59×50.5/80.5 | 3046.18×1820.59×60.7/90.7 | 36
+   Machine weight (kg)
+===== 15 84 rows
+   Display size | 65inch | 75inch | 85inch | 86inch | 98inch
+   Model No. | QD-Q9865 | QD-Q9875 | QD-Q9885 | QD-Q9886 | QD-Q9898
+   Display | Display type | AUO/CHIMEI/TCL CSOT BOE LCD panel | BOE
+   Backlight | D-LED
+   resolution | 3840*2160
+   Overall brightness | ≥320cd/㎡ | ≥350cd/㎡ | 350cd/m² | 350cd/m² | 320cd/m²
+   Contrast ratio | 4000:1 | 4000:1 | 4000:1 | 4000:1 | 1200:1
+   Response time | 6ms | 6ms | 6ms | 8ms | 8ms
+   Pixel pitch (mm) | 0.124×0.372 (H×V) | 0.4298 x 0.4298 | 0.4875 x 0.4875 | 0.4935 x 0.4935 | 0.5622 x 0.5622
+   Refresh rate | 60Hz
+   Viewing angle | 178/178
+   Color saturation (x% NTSC) | 0.72
+   Display area (mm) | 1428.48*803.52 | 1650.24×928.26 | 1872×1053 | 1895.04×1065.96 | 2158.85（H）*1214.35(V)
+   Display color | 8 bit/1.07 Billion
+   Screen life | ≥50000h
+   Aspect ratio | 16:9 (H:V)
+   Touch screen | Touch technology | Infrared touch
+   Glass | 4mm tempered anti-glare glass
+   Glass hardness | 7Mohs
+   Multi-touch point | 20 points multi-touch
+   Response time | 5ms
+   Touch accuracy | ±2mm
+   Touch diameter | ≥3mm
+   Input | Finger, pen or any opaque object
+   Interface Type | USB 2.0 full speed
+   Operating Voltage | DC+5V±6%
+   Power consumption | ≤2 W
+   OPS (pluggable) | Chip | NM70/H87/H81/H110/H410/H510
+   CPU | i3/i5/i7/i9
+   Generation | 2/3/4/6/7/8/9/10/11
+   RAM | 4/ 8/16GB
+   Harddisk | 128/256/512GB/1TB
+   I/o ports | JAE connector (80pin VGA*1 HDMI*1 Rj45 Gigabit *1 USB3.0*2 USB2.0*4 Auio out*1 MIC in *1 Rs232*1 DP*1 (optional)
+   System | Windows 10
+   Optional | Bluetooth 5G (Optional)
+   Android system | System | Android， support dual system
+   Android version | Android 11
+   CPU architecture | A55*4
+   CPU working frequency | 2.0 GHz
+   CPU cores | Quad core
+   GPU | Mali G52MP2
+   RAM | DDR4 4G
+   Storage | Emmc 32G
+   Language
+   Power | Voltage | 100 V ~ 240 V/AC, 50/60 Hz
+   Maximum power (without OPS) | ≤160W | ≤280W | ≤380W | ≤380W | ≤400W
+   Standby power consumption | ≦0.5W
+   OPS power supply | 19V(DC)/5A
+   Speaker | 8Ω/10W*2
+   Power button | *1
+   COAX | *1
+   RS-232 | *1
+   AV In | *1
+   AV OUT | *1
+   Earphone OUT | *1
+   MIC IN | *1
+   YPBPR | *1
+   RJ45 OUT | *1
+   RJ45 IN | *1
+   HDMI in | *3 ( front *1)
+   Touch USB | *2 ( front *1)
+   Type-c | *1
+   USB 3.0 | *3 ( Two sets of dual channels)
+   USB2.0 | *2 ( front *2)
+   TF-CARD | *1
+   Environment | Operating temperature | 0℃ ~ 40℃
+   stored temperature | -10℃ ~ 60℃
+   Working humidity | 20% ~ 80%
+   Storage humidity | 10% ~ 60%
+   Maximum use time (hours*days) | 18Hours*7days
+   Construction | net weight | 38Kg | 57kg | 74kg | 74kg | 87.1KG
+   Gross weight | 46kg | 70kg | 91kg | 91kg | 111KG
+   interactive board size (L * W * H) mm | 1486*93.64*913.22 | 1717.4*100.3*1056.3 | 1962.2*100.3*1194.1 | 1962.2*100.3*1194.1 | 2220*105.7*1324
+   Packing size (L * W * H) carton mm | 1600*200*1030 | 1855*200*1170 | 2095*230*1320 | 2095*230*1320 | 2358*280*1485
+   VESA | 400*200 (4-M8 screw hole) | 600*400 (4-M8 screw hole) | 600*400 (4-M8 screw hole) | 600*400 (4-M8 screw hole) | 900*600 (4-M8 screw hole)
+   Cabinet material | Aluminum frame, metal back
+   Cabinet color | Dark iron gray/black
+   Accessories | Wifi antenna | *3
+   Adsorption pen | *1
+   remote control | *1
+   Instructions | *1
+   Certificate of conformity/warranty card | *1
+   1.5m power cord | *1
+   Wall mount (screw included) | *1（set）
+===== 21 0 rows
+===== 22 26 rows
+   Pixel Pitch | 4 | mm
+   Resolution | 80 | × | 40
+   Pixel Quanity | 3200
+   Dimension | 320 | mm | × | 160 | mm
+   Pixel Configuration | SMD red+green+bule
+   Power | =<36W
+   Electric Current | 7.2A
+   Lamp | SMD1921
+   Dimension | 960 | mm （ W ） | × | 960 | mm （ H ） | 100 | mm （ T ）
+   Resolution | 96 | × | 96
+   Power supply | 5V60A300W 200-240V
+   Maintenance type | Simple iron cabinet rear maintenance
+   Power Supply Quanity | 3 PCS
+   Dimension | 640 | mm （ W ） | × | 640 | mm （ H ） | 100 | mm （ T ）
+   Resolution | 160 | × | 160
+   Power supply | 5V60A300W 200-240V
+   Maintenance type | Simple iron cabinet rear maintenance
+   Power Supply Quanity | 2 PCS
+   Pixel Density | 62500 | Input Voltage | AC110~240V
+   Ave.Power Consumption | 300 | Working Temperature | -10 ℃ ~50 ℃
+   Max.Power Consumption | 900 | Storing Temperature | -20 ℃ ~60 ℃
+   Driving IC | Constant Current Driving | Working humidity | 10% ～ 80%RH
+   Refresh Rate | 1920Hz | Viewing Angle | H: 160°/V: 140°
+   Brightness | 5500 nits | Lifespan | 100000hrs
+   IP Grade | IP65 | Control | Syn/Asynchronous
+   Repetition Frequency | 50/60Hz | Standard Packing | woode case
+===== 23 0 rows
+===== 24 0 rows
+===== 25 0 rows
+===== 26 0 rows
+===== 27 0 rows
+===== 28 0 rows
+===== 16 0 rows
+===== 18 0 rows
+===== 19 0 rows
