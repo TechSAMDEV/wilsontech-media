@@ -3,8 +3,8 @@
   'use strict';
   var CFG = {
     // Publishable (browser-safe) key: it can only add rows to wilson_enquiries, never read them.
-    url: 'https://ndlrjfhhropxfpwbkfiy.supabase.co',
-    key: 'sb_publishable_LYupve1pXFvEMvAG8PqPcA_ciM2AOhn',
+    url: 'https://kmnjanfwsjnxzsekiigp.supabase.co',
+    key: 'sb_publishable_eMITSqPJqmgUq9mx9d4_1g_ns_fFPaR',
     table: 'wilson_enquiries',
     phone: '0802 449 9835',
     email: 'wilsontechmedia@gmail.com'
