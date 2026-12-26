@@ -14,7 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "public"
-SITE = "https://wilsontech-media.vercel.app"   # change to the client's own domain at cutover
+SITE = "https://wilsontechmedia.vercel.app/"   # change to the client's own domain at cutover
 BRAND = "Wilson Multimedia Technologies"
 LEGAL = "Wilson Technologies Multimedia Concept Ltd"
 PROFILE_NAME = "Wilson Multimedia Technologies Concepts Ltd"
